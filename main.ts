@@ -1,2 +1,2 @@
 f=require('fs'),n=f.readdirSync('/input')[0]
-f.writeFileSync('/output/'+n.slice(0,~1)+'out',f.readFileSync('/input/'+n).map(c=>c^32*((c|32)-97>>>0<26)))
+f.writeFileSync('/output/'+n.slice(0,~1)+'out',f.readFileSync('/input/'+n).map(d=>d^32*((d|32)-97>>>0<26)))
